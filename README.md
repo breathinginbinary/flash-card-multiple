@@ -7,6 +7,8 @@ FlashCardMultiple is an application for building flash cards that hold **multipl
 - multiple-choice style items, where one prompt has several possible responses;
 - anything where several associated combinations are easier to learn side by side.
 
+This application is an experiment in AI-assisted development. I built it with Claude Code to see where it helps and where it fails, so it is still under development and may change.
+
 > **Status:** This project is under active development and is not a finished product. Features and behavior may change. See the SPEC.md file to view the specs this application was designed from.
 
 This is the Angular front end. It talks to the companion ASP.NET Core API in `flash-cards-multiple-api`, whose `USER-GUIDE.md` explains how to use the UI.
